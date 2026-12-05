@@ -1,0 +1,18 @@
+{
+  "mint": "8MUJhwkeXZ5raZ89BnLAZ1tfZPYsLyPYJLxwJBypump",
+  "name": "Trump Arch Blocked",
+  "symbol": "Trump Arch",
+  "price": 2.626e-05,
+  "candles": [
+    {
+      "t": "2026-12-05T20:06:53Z",
+      "v": 2.626e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=8MUJhwkeXZ5raZ89BnLAZ1tfZPYsLyPYJLxwJBypump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "CVe8Y5geicG6Ef63ZGmEyLHLSwguAfVgAsRw4ozppump",
+  "name": "Two Idiotas Trading Solana",
+  "symbol": "TITS",
+  "price": 1.144e-08,
+  "candles": [
+    {
+      "t": "2026-12-05T19:57:50Z",
+      "v": 1.144e-08
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=CVe8Y5geicG6Ef63ZGmEyLHLSwguAfVgAsRw4ozppump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

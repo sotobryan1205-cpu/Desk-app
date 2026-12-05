@@ -1,0 +1,18 @@
+{
+  "mint": "BDSHvpkNzr5or8wsUNwk3dXtx4m3jSqyVHmRbWg8pump",
+  "name": "Satoshi Fake News",
+  "symbol": "Satoshi",
+  "price": 3.035e-06,
+  "candles": [
+    {
+      "t": "2026-12-05T19:36:45Z",
+      "v": 3.035e-06
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=BDSHvpkNzr5or8wsUNwk3dXtx4m3jSqyVHmRbWg8pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

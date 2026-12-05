@@ -1,0 +1,18 @@
+{
+  "mint": "EB3FX81mhKLgiEiJPc5YdWDHMAKNt4FL5Nrr4bj2pump",
+  "name": "kfc",
+  "symbol": "kfc",
+  "price": 4.657e-10,
+  "candles": [
+    {
+      "t": "2026-12-05T19:45:47Z",
+      "v": 4.657e-10
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=EB3FX81mhKLgiEiJPc5YdWDHMAKNt4FL5Nrr4bj2pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

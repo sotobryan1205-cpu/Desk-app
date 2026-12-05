@@ -1,0 +1,18 @@
+{
+  "mint": "GKXXkiXFRBFmD3jnfz3DgNiccLAm2QMx6D8EquSypump",
+  "name": "Quantum Monero Koala",
+  "symbol": "QKoala",
+  "price": 1.917e-05,
+  "candles": [
+    {
+      "t": "2026-12-05T19:54:48Z",
+      "v": 1.917e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=GKXXkiXFRBFmD3jnfz3DgNiccLAm2QMx6D8EquSypump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "CrP36WxhcaLLZFcQYauA3msQrWaLssVC1KTbyAG2pump",
+  "name": "BANI",
+  "symbol": "BANI",
+  "price": 7.531e-08,
+  "candles": [
+    {
+      "t": "2026-12-05T19:36:45Z",
+      "v": 7.531e-08
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=CrP36WxhcaLLZFcQYauA3msQrWaLssVC1KTbyAG2pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

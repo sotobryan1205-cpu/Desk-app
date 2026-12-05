@@ -1,0 +1,18 @@
+{
+  "mint": "F376GTQ1yfLD8JteFmdL9qmu3dnt72LSxbgSNC9Cpump",
+  "name": "Quantum Grid Hub",
+  "symbol": "Quantum",
+  "price": 2.646e-05,
+  "candles": [
+    {
+      "t": "2026-12-05T19:57:50Z",
+      "v": 2.646e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=F376GTQ1yfLD8JteFmdL9qmu3dnt72LSxbgSNC9Cpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

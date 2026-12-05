@@ -1,0 +1,18 @@
+{
+  "mint": "EeWF7sVvWZy4rNb9C7EP7SP3m8afHvR7VJojmMbDpump",
+  "name": "purple",
+  "symbol": "pruple",
+  "price": 1.945e-09,
+  "candles": [
+    {
+      "t": "2026-12-05T20:09:54Z",
+      "v": 1.945e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=EeWF7sVvWZy4rNb9C7EP7SP3m8afHvR7VJojmMbDpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

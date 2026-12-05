@@ -1,0 +1,18 @@
+{
+  "mint": "Fa655iJiJcuqGstxjEoHvVcCvVQeDE6k2WXMgmuxpump",
+  "name": "green cat",
+  "symbol": "GrenCAT",
+  "price": 1.283e-09,
+  "candles": [
+    {
+      "t": "2026-12-05T19:30:43Z",
+      "v": 1.283e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=Fa655iJiJcuqGstxjEoHvVcCvVQeDE6k2WXMgmuxpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

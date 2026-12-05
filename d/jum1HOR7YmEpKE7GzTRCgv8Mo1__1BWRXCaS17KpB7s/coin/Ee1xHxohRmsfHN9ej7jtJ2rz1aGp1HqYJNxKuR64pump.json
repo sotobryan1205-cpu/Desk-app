@@ -1,0 +1,18 @@
+{
+  "mint": "Ee1xHxohRmsfHN9ej7jtJ2rz1aGp1HqYJNxKuR64pump",
+  "name": "MoonChacha",
+  "symbol": "MCH",
+  "price": 1.002e-09,
+  "candles": [
+    {
+      "t": "2026-12-05T19:33:44Z",
+      "v": 1.002e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=Ee1xHxohRmsfHN9ej7jtJ2rz1aGp1HqYJNxKuR64pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

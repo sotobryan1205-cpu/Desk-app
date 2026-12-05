@@ -1,0 +1,18 @@
+{
+  "mint": "E5dMQxS5ppnhD9aHzo1XA2sWHNFJu8vW4ooEVafwpump",
+  "name": "STENKS",
+  "symbol": "STENKS",
+  "price": 1.652e-07,
+  "candles": [
+    {
+      "t": "2026-12-05T20:06:53Z",
+      "v": 1.652e-07
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=E5dMQxS5ppnhD9aHzo1XA2sWHNFJu8vW4ooEVafwpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

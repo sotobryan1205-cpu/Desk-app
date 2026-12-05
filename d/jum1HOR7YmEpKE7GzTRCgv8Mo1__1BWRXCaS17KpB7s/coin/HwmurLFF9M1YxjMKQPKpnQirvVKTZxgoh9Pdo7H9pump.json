@@ -1,0 +1,18 @@
+{
+  "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+  "name": "Quantum X Money",
+  "symbol": "QXM",
+  "price": 0.0001126,
+  "candles": [
+    {
+      "t": "2026-12-05T20:06:53Z",
+      "v": 0.0001126
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

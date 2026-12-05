@@ -1,0 +1,18 @@
+{
+  "mint": "GyEk71Pk8REPW1ZKCZyLW5hhSrfcFqKREnyHGRewpump",
+  "name": "ballon",
+  "symbol": "BALLONdor",
+  "price": 2.641e-09,
+  "candles": [
+    {
+      "t": "2026-12-05T19:39:46Z",
+      "v": 2.641e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=GyEk71Pk8REPW1ZKCZyLW5hhSrfcFqKREnyHGRewpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

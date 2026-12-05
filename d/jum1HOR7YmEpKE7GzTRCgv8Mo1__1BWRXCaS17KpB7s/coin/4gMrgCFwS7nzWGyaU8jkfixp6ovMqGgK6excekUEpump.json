@@ -1,0 +1,18 @@
+{
+  "mint": "4gMrgCFwS7nzWGyaU8jkfixp6ovMqGgK6excekUEpump",
+  "name": "Quantum Jesus",
+  "symbol": "QESUS",
+  "price": 0.0002111,
+  "candles": [
+    {
+      "t": "2026-12-05T19:30:43Z",
+      "v": 0.0002111
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=4gMrgCFwS7nzWGyaU8jkfixp6ovMqGgK6excekUEpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}
