@@ -1,0 +1,18 @@
+{
+  "mint": "5uXQ1xvzNWnJxSp8NQEB3P9xeBewgj18dX2Z5pCKpump",
+  "name": "$TEMPURA",
+  "symbol": "$TEMPURA",
+  "price": 1.409e-06,
+  "candles": [
+    {
+      "t": "2026-12-12T16:57:48Z",
+      "v": 1.409e-06
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=5uXQ1xvzNWnJxSp8NQEB3P9xeBewgj18dX2Z5pCKpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "Fy9NUBWuiZY1JSGQseX6Monr7gRJzsjcd17HCpCXpump",
+  "name": "FROINK",
+  "symbol": "$FROINK",
+  "price": 2.471e-09,
+  "candles": [
+    {
+      "t": "2026-12-12T17:00:49Z",
+      "v": 2.471e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=Fy9NUBWuiZY1JSGQseX6Monr7gRJzsjcd17HCpCXpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

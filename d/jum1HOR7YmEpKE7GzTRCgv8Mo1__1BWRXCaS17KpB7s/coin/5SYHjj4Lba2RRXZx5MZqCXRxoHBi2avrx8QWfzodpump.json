@@ -1,0 +1,18 @@
+{
+  "mint": "5SYHjj4Lba2RRXZx5MZqCXRxoHBi2avrx8QWfzodpump",
+  "name": "Chicken",
+  "symbol": "CHN",
+  "price": 7.234e-09,
+  "candles": [
+    {
+      "t": "2026-12-12T17:00:50Z",
+      "v": 7.234e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=5SYHjj4Lba2RRXZx5MZqCXRxoHBi2avrx8QWfzodpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "AP8SUixUQSgoQHgMEdNa85WErPpzoxEiQKva4GLfpump",
+  "name": "FRAUDLON",
+  "symbol": "FRUADLON",
+  "price": 2.724e-05,
+  "candles": [
+    {
+      "t": "2026-12-12T16:51:46Z",
+      "v": 2.724e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=AP8SUixUQSgoQHgMEdNa85WErPpzoxEiQKva4GLfpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "BpRrebDxEL9w4HQv7behkz95TDGUZpq4QBxrTJbFpump",
+  "name": "\ud83d\udc08\u200d\u2b1b Fomo Cat \ud83d\udc08\u200d\u2b1b",
+  "symbol": "FOMOCAT",
+  "price": 3.366e-09,
+  "candles": [
+    {
+      "t": "2026-12-12T17:06:51Z",
+      "v": 3.366e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=BpRrebDxEL9w4HQv7behkz95TDGUZpq4QBxrTJbFpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

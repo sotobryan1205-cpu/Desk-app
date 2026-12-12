@@ -1,0 +1,18 @@
+{
+  "mint": "ESkSEbuZYtSdw3d8H1u3iC8SZQ8nMWovrsid3Vcmpump",
+  "name": "BullMode \ud83d\udc02\ud83d\udc9a",
+  "symbol": "$BULL",
+  "price": 1.329e-08,
+  "candles": [
+    {
+      "t": "2026-12-12T17:03:51Z",
+      "v": 1.329e-08
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=ESkSEbuZYtSdw3d8H1u3iC8SZQ8nMWovrsid3Vcmpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}
