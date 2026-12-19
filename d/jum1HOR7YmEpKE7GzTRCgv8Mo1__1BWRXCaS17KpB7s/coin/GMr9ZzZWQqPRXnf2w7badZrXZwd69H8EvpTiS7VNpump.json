@@ -1,0 +1,18 @@
+{
+  "mint": "GMr9ZzZWQqPRXnf2w7badZrXZwd69H8EvpTiS7VNpump",
+  "name": "UFO",
+  "symbol": "UFO",
+  "price": 1.839e-08,
+  "candles": [
+    {
+      "t": "2026-12-19T21:52:55Z",
+      "v": 1.839e-08
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=GMr9ZzZWQqPRXnf2w7badZrXZwd69H8EvpTiS7VNpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

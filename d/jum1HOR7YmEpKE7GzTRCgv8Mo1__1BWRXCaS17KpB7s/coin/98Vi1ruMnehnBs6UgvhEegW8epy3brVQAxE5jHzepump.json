@@ -1,0 +1,18 @@
+{
+  "mint": "98Vi1ruMnehnBs6UgvhEegW8epy3brVQAxE5jHzepump",
+  "name": "Variational",
+  "symbol": "VAR",
+  "price": 2.74e-05,
+  "candles": [
+    {
+      "t": "2026-12-19T21:43:50Z",
+      "v": 2.74e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=98Vi1ruMnehnBs6UgvhEegW8epy3brVQAxE5jHzepump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

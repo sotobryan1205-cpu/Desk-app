@@ -1,0 +1,18 @@
+{
+  "mint": "Bgi2rFovD8mSw1fHRP9x2ui5qS3eLpq6XtQNo6KHpump",
+  "name": "MAYHEM MODE",
+  "symbol": "MAYHEM",
+  "price": 1.39e-09,
+  "candles": [
+    {
+      "t": "2026-12-19T21:43:49Z",
+      "v": 1.39e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=Bgi2rFovD8mSw1fHRP9x2ui5qS3eLpq6XtQNo6KHpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

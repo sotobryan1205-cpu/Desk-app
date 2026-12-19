@@ -1,0 +1,18 @@
+{
+  "mint": "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump",
+  "name": "The Dancing Groom",
+  "symbol": "GROOM",
+  "price": 2.182e-05,
+  "candles": [
+    {
+      "t": "2026-12-19T21:46:52Z",
+      "v": 2.182e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

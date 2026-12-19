@@ -1,0 +1,505 @@
+{
+  "rows": [
+    {
+      "ts": "2026-12-19T21:59:05Z",
+      "kind": "scan",
+      "mint": "BMvurBaxTo6G3QZYaSZDi4pC8ASBg48SCFT3y1wkpump",
+      "agent": "scanner",
+      "title": "Migration BMvurB\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:55:57Z",
+      "kind": "rejected",
+      "mint": "StLZdxcedHxWQDFnU42a1FUykNqCqCLs2YAMK28pump",
+      "agent": "scanner",
+      "title": "Elon Says Bug",
+      "subtitle": "Scanner \u00b7 liq $5.1K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:55:56Z",
+      "kind": "rejected",
+      "mint": "Eo2H5dc5gy5o6tUvenGzfqkuLnvzWRMbbKvpC41Apump",
+      "agent": "scanner",
+      "title": "a christmas miracle\u2060",
+      "subtitle": "Scanner \u00b7 liq $10.9K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:55:56Z",
+      "kind": "rejected",
+      "mint": "6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump",
+      "agent": "scanner",
+      "title": "We\u2019re All Gonna Make It",
+      "subtitle": "Scanner \u00b7 liq $24.1K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:55:56Z",
+      "kind": "rejected",
+      "mint": "EH49WUDKum9mRtDu2XXaEvs5uvgfAwtxJjH3B9HVpump",
+      "agent": "scanner",
+      "title": "Compute",
+      "subtitle": "Scanner \u00b7 liq $9.1K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:55:39Z",
+      "kind": "scan",
+      "mint": "StLZdxcedHxWQDFnU42a1FUykNqCqCLs2YAMK28pump",
+      "agent": "scanner",
+      "title": "Migration StLZdx\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:55:00Z",
+      "kind": "scan",
+      "mint": "Eo2H5dc5gy5o6tUvenGzfqkuLnvzWRMbbKvpC41Apump",
+      "agent": "scanner",
+      "title": "Migration Eo2H5d\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:54:57Z",
+      "kind": "scan",
+      "mint": "6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump",
+      "agent": "scanner",
+      "title": "Migration 6Aybpr\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:54:20Z",
+      "kind": "scan",
+      "mint": "EH49WUDKum9mRtDu2XXaEvs5uvgfAwtxJjH3B9HVpump",
+      "agent": "scanner",
+      "title": "Migration EH49WU\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:53:20Z",
+      "kind": "rejected",
+      "mint": "AftzNmtFZygm4HgZj7JvxZyPMxMmgJKzpcx78JrpGARq",
+      "agent": "scanner",
+      "title": "Filtered AftzNmtF",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:52:55Z",
+      "kind": "rejected",
+      "mint": "GMr9ZzZWQqPRXnf2w7badZrXZwd69H8EvpTiS7VNpump",
+      "agent": "scanner",
+      "title": "UFO",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:52:55Z",
+      "kind": "rejected",
+      "mint": "3fg6YY6h1b4AsMu82TnqqFLztynWPnL1bPbnUq3xpump",
+      "agent": "scanner",
+      "title": "green cat",
+      "subtitle": "Scanner \u00b7 liq $0.1K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:52:55Z",
+      "kind": "rejected",
+      "mint": "HEhMz8GDYppxE1cuxNW6EJdkkY2VenrCprDiFFcapump",
+      "agent": "scanner",
+      "title": "iris",
+      "subtitle": "Scanner \u00b7 liq $10.2K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:52:54Z",
+      "kind": "rejected",
+      "mint": "GPXHAQ2nN1foaXB4kPVA4NCwK3gN7HD6v3iPU3Qnpump",
+      "agent": "scanner",
+      "title": "Looksmax CATE",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:52:32Z",
+      "kind": "scan",
+      "mint": "GMr9ZzZWQqPRXnf2w7badZrXZwd69H8EvpTiS7VNpump",
+      "agent": "scanner",
+      "title": "Migration GMr9Zz\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:50:25Z",
+      "kind": "scan",
+      "mint": "3fg6YY6h1b4AsMu82TnqqFLztynWPnL1bPbnUq3xpump",
+      "agent": "scanner",
+      "title": "Migration 3fg6YY\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:50:17Z",
+      "kind": "scan",
+      "mint": "HEhMz8GDYppxE1cuxNW6EJdkkY2VenrCprDiFFcapump",
+      "agent": "scanner",
+      "title": "Migration HEhMz8\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:50:11Z",
+      "kind": "scan",
+      "mint": "GPXHAQ2nN1foaXB4kPVA4NCwK3gN7HD6v3iPU3Qnpump",
+      "agent": "scanner",
+      "title": "Migration GPXHAQ\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:49:54Z",
+      "kind": "rejected",
+      "mint": "5iMuSiAUh3huFkGeo2gFWDMEcESSK8Ck9GcXxUXpump",
+      "agent": "scanner",
+      "title": "SOMALIA",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:49:53Z",
+      "kind": "rejected",
+      "mint": "EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump",
+      "agent": "scanner",
+      "title": "The Minecraft Dev",
+      "subtitle": "Scanner \u00b7 liq $9.5K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:48:14Z",
+      "kind": "scan",
+      "mint": "5iMuSiAUh3huFkGeo2gFWDMEcESSK8Ck9GcXxUXpump",
+      "agent": "scanner",
+      "title": "Migration 5iMuSi\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:48:00Z",
+      "kind": "scan",
+      "mint": "EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump",
+      "agent": "scanner",
+      "title": "Migration EHZ3LJ\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:46:53Z",
+      "kind": "rejected",
+      "mint": "CdtA1teBbebefHC5sBcnH3cgnXLQ3wmVh9cpoibHuBC5",
+      "agent": "scanner",
+      "title": "Filtered CdtA1teB",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:46:53Z",
+      "kind": "rejected",
+      "mint": "H9opzCxbVoB7kCjKa75msvkB2nXnRyGSUpmet2wapump",
+      "agent": "scanner",
+      "title": "worldly",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:46:52Z",
+      "kind": "rejected",
+      "mint": "BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump",
+      "agent": "scanner",
+      "title": "Catility",
+      "subtitle": "Scanner \u00b7 liq $14.5K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:46:52Z",
+      "kind": "rejected",
+      "mint": "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump",
+      "agent": "scanner",
+      "title": "The Dancing Groom",
+      "subtitle": "Scanner \u00b7 liq $8.6K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:46:52Z",
+      "kind": "rejected",
+      "mint": "67LJuAELhf4HwFUnijWYJLWoUFFLW1erwC9U9AvFpump",
+      "agent": "scanner",
+      "title": "CashmereLabs",
+      "subtitle": "Scanner \u00b7 liq $9.8K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:46:51Z",
+      "kind": "rejected",
+      "mint": "38hwTtvvVdak3SjJTCeKu9Q3NqtmFiVtEd6rFpoupump",
+      "agent": "scanner",
+      "title": "Elon Musk Metacoin",
+      "subtitle": "Scanner \u00b7 liq $10.9K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:45:33Z",
+      "kind": "scan",
+      "mint": "H9opzCxbVoB7kCjKa75msvkB2nXnRyGSUpmet2wapump",
+      "agent": "scanner",
+      "title": "Migration H9opzC\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:45:05Z",
+      "kind": "scan",
+      "mint": "BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump",
+      "agent": "scanner",
+      "title": "Migration BXjvZt\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:44:48Z",
+      "kind": "scan",
+      "mint": "3PDVLNDHMxUTBRZidbf3X9DiRJ8PNqpWfvXwWQmEpump",
+      "agent": "scanner",
+      "title": "Migration 3PDVLN\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:44:33Z",
+      "kind": "scan",
+      "mint": "67LJuAELhf4HwFUnijWYJLWoUFFLW1erwC9U9AvFpump",
+      "agent": "scanner",
+      "title": "Migration 67LJuA\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:44:14Z",
+      "kind": "rejected",
+      "mint": "5M9DNaEw1g8Juv6UxtLDuroStiRxciEzGqeTjMg6j7df",
+      "agent": "scanner",
+      "title": "Filtered 5M9DNaEw",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:44:01Z",
+      "kind": "scan",
+      "mint": "38hwTtvvVdak3SjJTCeKu9Q3NqtmFiVtEd6rFpoupump",
+      "agent": "scanner",
+      "title": "Migration 38hwTt\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:43:51Z",
+      "kind": "rejected",
+      "mint": "98Vi1ruMnehnBs6UgvhEegW8epy3brVQAxE5jHzepump",
+      "agent": "scanner",
+      "title": "Variational",
+      "subtitle": "Scanner \u00b7 liq $9.7K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:43:50Z",
+      "kind": "rejected",
+      "mint": "3fAePt6BMPsYH6WU3tCP8bc5Veuh4zd2Xjd9ae7Cpump",
+      "agent": "scanner",
+      "title": "awdawd",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:43:50Z",
+      "kind": "rejected",
+      "mint": "HDGBq5GXuXe3LXvEgjhCZoSspfP42Gq9u1c9STntpump",
+      "agent": "scanner",
+      "title": "Gnome Gnoyd",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:43:50Z",
+      "kind": "rejected",
+      "mint": "3HzW5dZDjpnQ3ppdZyZAGpprLnmCKtym9GEmq1Mdpump",
+      "agent": "scanner",
+      "title": "Looksmax CATE",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:43:50Z",
+      "kind": "rejected",
+      "mint": "Bgi2rFovD8mSw1fHRP9x2ui5qS3eLpq6XtQNo6KHpump",
+      "agent": "scanner",
+      "title": "MAYHEM MODE",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:43:49Z",
+      "kind": "rejected",
+      "mint": "E1VyA3Tc1UVaJ2mmwn4jmEuDdo9xb1CA9wwzXfA9pump",
+      "agent": "scanner",
+      "title": "Folio",
+      "subtitle": "Scanner \u00b7 liq $9.8K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:42:55Z",
+      "kind": "scan",
+      "mint": "98Vi1ruMnehnBs6UgvhEegW8epy3brVQAxE5jHzepump",
+      "agent": "scanner",
+      "title": "Migration 98Vi1r\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:42:50Z",
+      "kind": "scan",
+      "mint": "3fAePt6BMPsYH6WU3tCP8bc5Veuh4zd2Xjd9ae7Cpump",
+      "agent": "scanner",
+      "title": "Migration 3fAePt\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:42:49Z",
+      "kind": "scan",
+      "mint": "HDGBq5GXuXe3LXvEgjhCZoSspfP42Gq9u1c9STntpump",
+      "agent": "scanner",
+      "title": "Migration HDGBq5\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:41:57Z",
+      "kind": "scan",
+      "mint": "3HzW5dZDjpnQ3ppdZyZAGpprLnmCKtym9GEmq1Mdpump",
+      "agent": "scanner",
+      "title": "Migration 3HzW5d\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:41:28Z",
+      "kind": "scan",
+      "mint": "Bgi2rFovD8mSw1fHRP9x2ui5qS3eLpq6XtQNo6KHpump",
+      "agent": "scanner",
+      "title": "Migration Bgi2rF\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:40:55Z",
+      "kind": "scan",
+      "mint": "E1VyA3Tc1UVaJ2mmwn4jmEuDdo9xb1CA9wwzXfA9pump",
+      "agent": "scanner",
+      "title": "Migration E1VyA3\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:40:49Z",
+      "kind": "rejected",
+      "mint": "C9nzXB5jXBSzEcQqCQ652cyebpfSrP3TDrM1p6onpump",
+      "agent": "scanner",
+      "title": "PIG2",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:39:34Z",
+      "kind": "scan",
+      "mint": "C9nzXB5jXBSzEcQqCQ652cyebpfSrP3TDrM1p6onpump",
+      "agent": "scanner",
+      "title": "Migration C9nzXB\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:37:48Z",
+      "kind": "rejected",
+      "mint": "DfNGKfNz9aeXf668fXRkqAUqxBvxzCHJzv1GqaYdpump",
+      "agent": "scanner",
+      "title": "BUY ",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2026-12-19T21:35:36Z",
+      "kind": "scan",
+      "mint": "DfNGKfNz9aeXf668fXRkqAUqxBvxzCHJzv1GqaYdpump",
+      "agent": "scanner",
+      "title": "Migration DfNGKf\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    }
+  ],
+  "updated_at": "2026-12-19T22:00:53Z"
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "StLZdxcedHxWQDFnU42a1FUykNqCqCLs2YAMK28pump",
+  "name": "Elon Says Bug",
+  "symbol": "BUG",
+  "price": 1.961e-05,
+  "candles": [
+    {
+      "t": "2026-12-19T21:55:56Z",
+      "v": 1.961e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=StLZdxcedHxWQDFnU42a1FUykNqCqCLs2YAMK28pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

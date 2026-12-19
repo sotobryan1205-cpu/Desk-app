@@ -1,0 +1,18 @@
+{
+  "mint": "3HzW5dZDjpnQ3ppdZyZAGpprLnmCKtym9GEmq1Mdpump",
+  "name": "Looksmax CATE",
+  "symbol": "BPCATE",
+  "price": 4.382e-10,
+  "candles": [
+    {
+      "t": "2026-12-19T21:43:50Z",
+      "v": 4.382e-10
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=3HzW5dZDjpnQ3ppdZyZAGpprLnmCKtym9GEmq1Mdpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

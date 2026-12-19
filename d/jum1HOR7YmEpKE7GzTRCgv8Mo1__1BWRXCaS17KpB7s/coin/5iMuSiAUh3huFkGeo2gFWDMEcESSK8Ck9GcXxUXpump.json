@@ -1,0 +1,18 @@
+{
+  "mint": "5iMuSiAUh3huFkGeo2gFWDMEcESSK8Ck9GcXxUXpump",
+  "name": "SOMALIA",
+  "symbol": "SOMALIA",
+  "price": 2.235e-08,
+  "candles": [
+    {
+      "t": "2026-12-19T21:49:53Z",
+      "v": 2.235e-08
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=5iMuSiAUh3huFkGeo2gFWDMEcESSK8Ck9GcXxUXpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

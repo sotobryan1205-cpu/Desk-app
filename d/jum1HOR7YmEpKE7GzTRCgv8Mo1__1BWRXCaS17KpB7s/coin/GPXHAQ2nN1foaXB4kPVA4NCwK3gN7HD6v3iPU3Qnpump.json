@@ -1,0 +1,18 @@
+{
+  "mint": "GPXHAQ2nN1foaXB4kPVA4NCwK3gN7HD6v3iPU3Qnpump",
+  "name": "Looksmax CATE",
+  "symbol": "BPCATE",
+  "price": 4.107e-10,
+  "candles": [
+    {
+      "t": "2026-12-19T21:52:54Z",
+      "v": 4.107e-10
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=GPXHAQ2nN1foaXB4kPVA4NCwK3gN7HD6v3iPU3Qnpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

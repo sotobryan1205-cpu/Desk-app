@@ -1,0 +1,18 @@
+{
+  "mint": "HEhMz8GDYppxE1cuxNW6EJdkkY2VenrCprDiFFcapump",
+  "name": "iris",
+  "symbol": "IRIS",
+  "price": 2.913e-05,
+  "candles": [
+    {
+      "t": "2026-12-19T21:52:54Z",
+      "v": 2.913e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=HEhMz8GDYppxE1cuxNW6EJdkkY2VenrCprDiFFcapump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

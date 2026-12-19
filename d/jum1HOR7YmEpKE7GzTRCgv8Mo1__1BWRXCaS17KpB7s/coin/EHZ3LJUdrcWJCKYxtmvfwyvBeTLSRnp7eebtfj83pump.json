@@ -1,0 +1,18 @@
+{
+  "mint": "EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump",
+  "name": "The Minecraft Dev",
+  "symbol": "TMD",
+  "price": 2.518e-05,
+  "candles": [
+    {
+      "t": "2026-12-19T21:49:53Z",
+      "v": 2.518e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}
