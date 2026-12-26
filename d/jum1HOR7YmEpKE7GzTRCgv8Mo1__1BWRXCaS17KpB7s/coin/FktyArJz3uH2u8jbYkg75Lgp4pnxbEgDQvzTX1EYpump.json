@@ -1,0 +1,18 @@
+{
+  "mint": "FktyArJz3uH2u8jbYkg75Lgp4pnxbEgDQvzTX1EYpump",
+  "name": "Artificial Gooning Inu",
+  "symbol": "AGI",
+  "price": 3.169e-05,
+  "candles": [
+    {
+      "t": "2026-12-26T20:01:43Z",
+      "v": 3.169e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=FktyArJz3uH2u8jbYkg75Lgp4pnxbEgDQvzTX1EYpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

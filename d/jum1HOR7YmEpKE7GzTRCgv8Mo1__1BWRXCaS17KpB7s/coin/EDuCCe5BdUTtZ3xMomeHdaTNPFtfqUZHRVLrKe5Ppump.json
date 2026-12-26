@@ -1,0 +1,18 @@
+{
+  "mint": "EDuCCe5BdUTtZ3xMomeHdaTNPFtfqUZHRVLrKe5Ppump",
+  "name": "BCT TREND",
+  "symbol": "TREND",
+  "price": 1.085e-08,
+  "candles": [
+    {
+      "t": "2026-12-26T20:07:45Z",
+      "v": 1.085e-08
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=EDuCCe5BdUTtZ3xMomeHdaTNPFtfqUZHRVLrKe5Ppump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

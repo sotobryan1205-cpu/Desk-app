@@ -1,0 +1,18 @@
+{
+  "mint": "2ZRpsZCCCZjYcz6S7mgDCERRbJjjy72rHvJPmLHYpump",
+  "name": "Lost Santa Hat in Wildy",
+  "symbol": "LSHW",
+  "price": 3.097e-07,
+  "candles": [
+    {
+      "t": "2026-12-26T20:07:45Z",
+      "v": 3.097e-07
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=2ZRpsZCCCZjYcz6S7mgDCERRbJjjy72rHvJPmLHYpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

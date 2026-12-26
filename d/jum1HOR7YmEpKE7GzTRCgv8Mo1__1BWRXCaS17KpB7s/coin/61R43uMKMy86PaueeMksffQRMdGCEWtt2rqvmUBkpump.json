@@ -1,0 +1,18 @@
+{
+  "mint": "61R43uMKMy86PaueeMksffQRMdGCEWtt2rqvmUBkpump",
+  "name": "The Brooklyn Dovekie",
+  "symbol": "DOVEKIE",
+  "price": 2.077e-05,
+  "candles": [
+    {
+      "t": "2026-12-26T19:58:42Z",
+      "v": 2.077e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=61R43uMKMy86PaueeMksffQRMdGCEWtt2rqvmUBkpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

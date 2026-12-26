@@ -1,0 +1,18 @@
+{
+  "mint": "yFs9s9wu613cquTPmWXPq34EhFqvx9b6fWAffaPpump",
+  "name": "Happyfeet",
+  "symbol": "Happyfeet",
+  "price": 3.406e-05,
+  "candles": [
+    {
+      "t": "2026-12-26T19:49:40Z",
+      "v": 3.406e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=yFs9s9wu613cquTPmWXPq34EhFqvx9b6fWAffaPpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

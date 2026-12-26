@@ -1,0 +1,18 @@
+{
+  "mint": "DDurvEzCGyN4o96df7B3PQHmDFc1SBVWekD3zBYFpump",
+  "name": "Just Call It",
+  "symbol": "CALL",
+  "price": 1.641e-05,
+  "candles": [
+    {
+      "t": "2026-12-26T20:10:46Z",
+      "v": 1.641e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=DDurvEzCGyN4o96df7B3PQHmDFc1SBVWekD3zBYFpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

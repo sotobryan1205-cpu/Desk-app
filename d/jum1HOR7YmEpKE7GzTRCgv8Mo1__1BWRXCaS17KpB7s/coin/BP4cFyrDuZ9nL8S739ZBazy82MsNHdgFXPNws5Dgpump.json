@@ -1,0 +1,18 @@
+{
+  "mint": "BP4cFyrDuZ9nL8S739ZBazy82MsNHdgFXPNws5Dgpump",
+  "name": "321321",
+  "symbol": "213321",
+  "price": 3.658e-09,
+  "candles": [
+    {
+      "t": "2026-12-26T19:49:40Z",
+      "v": 3.658e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=BP4cFyrDuZ9nL8S739ZBazy82MsNHdgFXPNws5Dgpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

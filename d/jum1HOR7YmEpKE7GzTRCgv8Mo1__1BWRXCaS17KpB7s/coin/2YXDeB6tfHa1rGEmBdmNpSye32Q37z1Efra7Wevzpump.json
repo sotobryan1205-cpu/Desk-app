@@ -1,0 +1,18 @@
+{
+  "mint": "2YXDeB6tfHa1rGEmBdmNpSye32Q37z1Efra7Wevzpump",
+  "name": "SKYBET",
+  "symbol": "T9000",
+  "price": 4.652e-10,
+  "candles": [
+    {
+      "t": "2026-12-26T20:13:47Z",
+      "v": 4.652e-10
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=2YXDeB6tfHa1rGEmBdmNpSye32Q37z1Efra7Wevzpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

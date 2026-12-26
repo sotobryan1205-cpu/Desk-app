@@ -1,0 +1,18 @@
+{
+  "mint": "8PRBAbqZjcH7hsGjZ4zLUL5AntQYAkrcw1PoPemypump",
+  "name": "Where To Invade Next",
+  "symbol": "WHERENEXT",
+  "price": 3.805e-05,
+  "candles": [
+    {
+      "t": "2026-12-26T19:43:37Z",
+      "v": 3.805e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=8PRBAbqZjcH7hsGjZ4zLUL5AntQYAkrcw1PoPemypump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "3BnTCKZrVReae2FzcPN14VKWtQrMRvjZzfuMvdBzpump",
+  "name": "Hattie",
+  "symbol": "HATTIE",
+  "price": 3.962e-05,
+  "candles": [
+    {
+      "t": "2026-12-26T19:43:38Z",
+      "v": 3.962e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=3BnTCKZrVReae2FzcPN14VKWtQrMRvjZzfuMvdBzpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

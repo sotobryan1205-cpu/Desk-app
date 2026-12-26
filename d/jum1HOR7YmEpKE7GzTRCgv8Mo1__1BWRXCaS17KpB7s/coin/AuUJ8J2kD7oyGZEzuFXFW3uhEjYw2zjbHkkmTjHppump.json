@@ -1,0 +1,18 @@
+{
+  "mint": "AuUJ8J2kD7oyGZEzuFXFW3uhEjYw2zjbHkkmTjHppump",
+  "name": "Infinite Money Printer",
+  "symbol": "IMP",
+  "price": 1.137e-05,
+  "candles": [
+    {
+      "t": "2026-12-26T19:43:38Z",
+      "v": 1.137e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=AuUJ8J2kD7oyGZEzuFXFW3uhEjYw2zjbHkkmTjHppump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}
