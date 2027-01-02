@@ -1,0 +1,18 @@
+{
+  "mint": "6mcDTu3agy2UzeLqpEmFd5ahzi7fFkE2NUoHt5Sdpump",
+  "name": "Iran Retaliation ",
+  "symbol": "IRAN",
+  "price": 2.804e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T17:11:17Z",
+      "v": 2.804e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=6mcDTu3agy2UzeLqpEmFd5ahzi7fFkE2NUoHt5Sdpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

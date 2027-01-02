@@ -1,0 +1,18 @@
+{
+  "mint": "6H3T2Dnb68ftjA1BayY6Fc9rvYjUPpoeeK618Qt4pump",
+  "name": "Runner",
+  "symbol": "Runner",
+  "price": 1.385e-09,
+  "candles": [
+    {
+      "t": "2027-01-02T17:08:15Z",
+      "v": 1.385e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=6H3T2Dnb68ftjA1BayY6Fc9rvYjUPpoeeK618Qt4pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

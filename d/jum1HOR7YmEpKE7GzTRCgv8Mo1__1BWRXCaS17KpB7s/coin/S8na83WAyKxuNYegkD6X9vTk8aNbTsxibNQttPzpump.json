@@ -1,0 +1,18 @@
+{
+  "mint": "S8na83WAyKxuNYegkD6X9vTk8aNbTsxibNQttPzpump",
+  "name": "kill tremp",
+  "symbol": "KILL",
+  "price": 2.036e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T16:44:12Z",
+      "v": 2.036e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=S8na83WAyKxuNYegkD6X9vTk8aNbTsxibNQttPzpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

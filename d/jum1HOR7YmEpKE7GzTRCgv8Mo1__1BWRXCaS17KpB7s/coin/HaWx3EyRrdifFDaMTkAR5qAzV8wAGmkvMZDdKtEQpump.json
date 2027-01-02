@@ -1,0 +1,18 @@
+{
+  "mint": "HaWx3EyRrdifFDaMTkAR5qAzV8wAGmkvMZDdKtEQpump",
+  "name": "grok64",
+  "symbol": "G64",
+  "price": 1.883e-09,
+  "candles": [
+    {
+      "t": "2027-01-02T17:11:16Z",
+      "v": 1.883e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=HaWx3EyRrdifFDaMTkAR5qAzV8wAGmkvMZDdKtEQpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

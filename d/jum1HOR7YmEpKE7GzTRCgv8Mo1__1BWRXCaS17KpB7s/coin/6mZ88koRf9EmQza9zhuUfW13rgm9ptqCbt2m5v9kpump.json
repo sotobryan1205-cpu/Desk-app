@@ -1,0 +1,18 @@
+{
+  "mint": "6mZ88koRf9EmQza9zhuUfW13rgm9ptqCbt2m5v9kpump",
+  "name": "Tori  Pet",
+  "symbol": "torir",
+  "price": 9.837e-10,
+  "candles": [
+    {
+      "t": "2027-01-02T16:32:10Z",
+      "v": 9.837e-10
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=6mZ88koRf9EmQza9zhuUfW13rgm9ptqCbt2m5v9kpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

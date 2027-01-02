@@ -1,0 +1,18 @@
+{
+  "mint": "AhBB6oRcmz5tdD7kdUoCGgD4TaU5xKh3rnLg4Q6ipump",
+  "name": "E-Moto",
+  "symbol": "ZOOM",
+  "price": 5.116e-09,
+  "candles": [
+    {
+      "t": "2027-01-02T16:44:12Z",
+      "v": 5.116e-09
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=AhBB6oRcmz5tdD7kdUoCGgD4TaU5xKh3rnLg4Q6ipump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

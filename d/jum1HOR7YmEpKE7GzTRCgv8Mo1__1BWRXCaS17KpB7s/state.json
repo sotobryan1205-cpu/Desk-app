@@ -1,0 +1,1588 @@
+{
+  "updated_at": "2027-01-02T17:26:17Z",
+  "mode": "PAPER",
+  "balance": 600.0,
+  "today_pct": 0.0,
+  "multiplier": 1.0,
+  "agents": [
+    {
+      "name": "scanner",
+      "label": "Scanner",
+      "status": "running",
+      "headline": "20 pools",
+      "subtitle": "last kill",
+      "decisions": [
+        {
+          "ts": "17:25:38",
+          "coin": "Fg4xdZFB",
+          "verdict": "kill",
+          "reason": "filtered: not pump",
+          "source": null
+        },
+        {
+          "ts": "17:23:19",
+          "coin": "H6DcHGR2",
+          "verdict": "kill",
+          "reason": "liq $0.0K",
+          "source": null
+        },
+        {
+          "ts": "17:23:18",
+          "coin": "35PCne5x",
+          "verdict": "kill",
+          "reason": "liq $10.1K",
+          "source": null
+        },
+        {
+          "ts": "17:20:18",
+          "coin": "FkfXGmAp",
+          "verdict": "kill",
+          "reason": "liq $0.1K",
+          "source": null
+        },
+        {
+          "ts": "17:14:06",
+          "coin": "E48MDUkg",
+          "verdict": "kill",
+          "reason": "filtered: not pump",
+          "source": null
+        },
+        {
+          "ts": "17:11:17",
+          "coin": "6mcDTu3a",
+          "verdict": "kill",
+          "reason": "liq $9.6K",
+          "source": null
+        },
+        {
+          "ts": "17:11:17",
+          "coin": "72KHiDP8",
+          "verdict": "kill",
+          "reason": "liq $0.0K",
+          "source": null
+        },
+        {
+          "ts": "17:11:16",
+          "coin": "HaWx3EyR",
+          "verdict": "kill",
+          "reason": "liq $0.0K",
+          "source": null
+        },
+        {
+          "ts": "17:10:58",
+          "coin": "HEj7x3kx",
+          "verdict": "kill",
+          "reason": "filtered: not pump",
+          "source": null
+        },
+        {
+          "ts": "17:08:16",
+          "coin": "6H3T2Dnb",
+          "verdict": "kill",
+          "reason": "liq $0.0K",
+          "source": null
+        },
+        {
+          "ts": "17:05:15",
+          "coin": "DBJY5C4f",
+          "verdict": "kill",
+          "reason": "liq $0.1K",
+          "source": null
+        },
+        {
+          "ts": "17:05:15",
+          "coin": "EQiCZsRa",
+          "verdict": "kill",
+          "reason": "liq $7.7K",
+          "source": null
+        },
+        {
+          "ts": "17:05:15",
+          "coin": "A1ho3aGj",
+          "verdict": "kill",
+          "reason": "liq $14.6K",
+          "source": null
+        },
+        {
+          "ts": "16:56:14",
+          "coin": "5PbGgDZc",
+          "verdict": "kill",
+          "reason": "liq $6.9K",
+          "source": null
+        },
+        {
+          "ts": "16:50:51",
+          "coin": "DG14PVcE",
+          "verdict": "kill",
+          "reason": "filtered: not pump",
+          "source": null
+        },
+        {
+          "ts": "16:50:13",
+          "coin": "BE7zw46A",
+          "verdict": "kill",
+          "reason": "liq $0.0K",
+          "source": null
+        },
+        {
+          "ts": "16:44:13",
+          "coin": "S8na83WA",
+          "verdict": "kill",
+          "reason": "liq $8.0K",
+          "source": null
+        },
+        {
+          "ts": "16:44:12",
+          "coin": "AhBB6oRc",
+          "verdict": "kill",
+          "reason": "liq $0.0K",
+          "source": null
+        },
+        {
+          "ts": "16:44:12",
+          "coin": "7hKbNsQ6",
+          "verdict": "kill",
+          "reason": "liq $7.8K",
+          "source": null
+        },
+        {
+          "ts": "16:41:11",
+          "coin": "BptUhhvq",
+          "verdict": "kill",
+          "reason": "liq $9.8K",
+          "source": null
+        }
+      ]
+    },
+    {
+      "name": "auditor",
+      "label": "Auditor",
+      "status": "running",
+      "headline": "8/8",
+      "subtitle": "",
+      "layers": [
+        {
+          "n": 1,
+          "name": "Mint authority",
+          "pass": true,
+          "value": "Revoked"
+        },
+        {
+          "n": 2,
+          "name": "Freeze authority",
+          "pass": true,
+          "value": "Revoked"
+        },
+        {
+          "n": 3,
+          "name": "Dev wallet",
+          "pass": true,
+          "value": "0.0% \u00b7 sold 0"
+        },
+        {
+          "n": 4,
+          "name": "Top 10 holders",
+          "pass": true,
+          "value": "21.4%"
+        },
+        {
+          "n": 5,
+          "name": "Liquidity",
+          "pass": true,
+          "value": "100% locked"
+        },
+        {
+          "n": 6,
+          "name": "Pool age",
+          "pass": true,
+          "value": "11m"
+        },
+        {
+          "n": 7,
+          "name": "Bundled wallets",
+          "pass": true,
+          "value": "None"
+        },
+        {
+          "n": 8,
+          "name": "Delegations",
+          "pass": true,
+          "value": "None"
+        }
+      ],
+      "decisions": []
+    },
+    {
+      "name": "analyst",
+      "label": "Analyst",
+      "status": "running",
+      "headline": "Scoring",
+      "subtitle": "rules mode",
+      "score": 75,
+      "decisions": [
+        {
+          "ts": "09:31:58",
+          "coin": "CM65K38b",
+          "verdict": "fail",
+          "reason": "chase 0.49"
+        },
+        {
+          "ts": "15:22:11",
+          "coin": "8rjgC1Gs",
+          "verdict": "fail",
+          "reason": "alive_6h 0.52"
+        },
+        {
+          "ts": "23:26:13",
+          "coin": "9msLfYfX",
+          "verdict": "fail",
+          "reason": "chase 0.65"
+        },
+        {
+          "ts": "19:48:48",
+          "coin": "CvXQ9qEr",
+          "verdict": "fail",
+          "reason": "alive_6h 0.28"
+        },
+        {
+          "ts": "10:35:06",
+          "coin": "EBiQSJ9d",
+          "verdict": "fail",
+          "reason": "alive_6h 0.30"
+        }
+      ]
+    },
+    {
+      "name": "executor",
+      "label": "Executor",
+      "status": "running",
+      "headline": "0 trades",
+      "subtitle": "PAPER fills only",
+      "decisions": []
+    },
+    {
+      "name": "risk",
+      "label": "Risk",
+      "status": "running",
+      "headline": "Idle",
+      "subtitle": "stop -6% \u00b7 trail 12%",
+      "decisions": []
+    },
+    {
+      "name": "copy",
+      "label": "Copy",
+      "status": "running",
+      "headline": "34 signals",
+      "subtitle": "watching 4 wallets",
+      "decisions": [
+        {
+          "ts": "15:08:34",
+          "coin": "73kHgX4S",
+          "verdict": "kill",
+          "reason": "@himreaper \u00b7 scanner \u00b7 already decided",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "15:07:56",
+          "coin": "73kHgX4S",
+          "verdict": "seen",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "15:02:57",
+          "coin": "5UPrufCV",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "15:03:11",
+          "coin": "5UPrufCV",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "15:03:21",
+          "coin": "5UPrufCV",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "15:03:28",
+          "coin": "5UPrufCV",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "14:45:19",
+          "coin": "FBZSpc9w",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "14:45:50",
+          "coin": "FBZSpc9w",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "14:46:23",
+          "coin": "FBZSpc9w",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "14:46:39",
+          "coin": "FBZSpc9w",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "14:46:49",
+          "coin": "SPCXxcqX",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "14:46:49",
+          "coin": "FBZSpc9w",
+          "verdict": "sell",
+          "reason": "@himreaper \u00b7 detected",
+          "source": "copy:himreaper"
+        },
+        {
+          "ts": "12:30:21",
+          "coin": "BT845WxZ",
+          "verdict": "sell",
+          "reason": "@starcatcher444 \u00b7 detected",
+          "source": "copy:starcatcher444"
+        },
+        {
+          "ts": "11:12:52",
+          "coin": "Topcat",
+          "verdict": "kill",
+          "reason": "@starcatcher444 \u00b7 scanner \u00b7 liq $15.1K",
+          "source": "copy:starcatcher444"
+        },
+        {
+          "ts": "11:05:32",
+          "coin": "BT845WxZ",
+          "verdict": "seen",
+          "reason": "@starcatcher444 \u00b7 detected",
+          "source": "copy:starcatcher444"
+        },
+        {
+          "ts": "11:08:06",
+          "coin": "J3NKxxXZ",
+          "verdict": "sell",
+          "reason": "@starcatcher444 \u00b7 detected",
+          "source": "copy:starcatcher444"
+        },
+        {
+          "ts": "11:08:23",
+          "coin": "A7bdiYdS",
+          "verdict": "sell",
+          "reason": "@starcatcher444 \u00b7 detected",
+          "source": "copy:starcatcher444"
+        },
+        {
+          "ts": "11:08:33",
+          "coin": "WXMRyRZh",
+          "verdict": "sell",
+          "reason": "@starcatcher444 \u00b7 detected",
+          "source": "copy:starcatcher444"
+        },
+        {
+          "ts": "11:08:57",
+          "coin": "BT845WxZ",
+          "verdict": "seen",
+          "reason": "@starcatcher444 \u00b7 detected",
+          "source": "copy:starcatcher444"
+        },
+        {
+          "ts": "09:52:08",
+          "coin": "6jQc5gPr",
+          "verdict": "kill",
+          "reason": "@diarra_mmd \u00b7 scanner \u00b7 already decided",
+          "source": "copy:diarra_mmd"
+        }
+      ]
+    }
+  ],
+  "activity": [
+    {
+      "ts": "2027-01-02T17:26:04Z",
+      "kind": "scan",
+      "mint": "GTVaVaoPKmQHmDrtgju3CLmMvk7gMsRYKK3GeemWpump",
+      "agent": "scanner",
+      "title": "Migration GTVaVa\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:25:38Z",
+      "kind": "rejected",
+      "mint": "Fg4xdZFBg31QKWGsNfYoLonkrc7TyykmYfWDk7MuDBf3",
+      "agent": "scanner",
+      "title": "Filtered Fg4xdZFB",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:23:19Z",
+      "kind": "rejected",
+      "mint": "H6DcHGR2j1mpFjfdZTieQX7KFLF6NnNhntz4RwDgpump",
+      "agent": "scanner",
+      "title": "Soljack",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:23:18Z",
+      "kind": "rejected",
+      "mint": "35PCne5xUsAZ9apW7hFtCyTBYTZKzdYjg399i75Mpump",
+      "agent": "scanner",
+      "title": "SpeakBuild",
+      "subtitle": "Scanner \u00b7 liq $10.1K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:21:59Z",
+      "kind": "scan",
+      "mint": "H6DcHGR2j1mpFjfdZTieQX7KFLF6NnNhntz4RwDgpump",
+      "agent": "scanner",
+      "title": "Migration H6DcHG\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:21:12Z",
+      "kind": "scan",
+      "mint": "35PCne5xUsAZ9apW7hFtCyTBYTZKzdYjg399i75Mpump",
+      "agent": "scanner",
+      "title": "Migration 35PCne\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:20:18Z",
+      "kind": "rejected",
+      "mint": "FkfXGmApTVQVhzAKUjb3r2Q7oUdVUuyJJKjwNR8gpump",
+      "agent": "scanner",
+      "title": "ERROR",
+      "subtitle": "Scanner \u00b7 liq $0.1K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:18:29Z",
+      "kind": "scan",
+      "mint": "FkfXGmApTVQVhzAKUjb3r2Q7oUdVUuyJJKjwNR8gpump",
+      "agent": "scanner",
+      "title": "Migration FkfXGm\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:14:06Z",
+      "kind": "rejected",
+      "mint": "E48MDUkgCVdsnaPc1aau8h8YUMRRwYwGYP3H5kmHbzJC",
+      "agent": "scanner",
+      "title": "Filtered E48MDUkg",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:11:17Z",
+      "kind": "rejected",
+      "mint": "6mcDTu3agy2UzeLqpEmFd5ahzi7fFkE2NUoHt5Sdpump",
+      "agent": "scanner",
+      "title": "Iran Retaliation ",
+      "subtitle": "Scanner \u00b7 liq $9.6K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:11:17Z",
+      "kind": "rejected",
+      "mint": "72KHiDP8XRKguX7Un2HCrNocPRGUrMtf4L1eLgccpump",
+      "agent": "scanner",
+      "title": "anime U.S dollar",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:11:16Z",
+      "kind": "rejected",
+      "mint": "HaWx3EyRrdifFDaMTkAR5qAzV8wAGmkvMZDdKtEQpump",
+      "agent": "scanner",
+      "title": "grok64",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:10:58Z",
+      "kind": "rejected",
+      "mint": "HEj7x3kxEuMXmWgEfaLgq9mdSxfQP1gHxmic8spu8QGb",
+      "agent": "scanner",
+      "title": "Filtered HEj7x3kx",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:10:43Z",
+      "kind": "scan",
+      "mint": "6mcDTu3agy2UzeLqpEmFd5ahzi7fFkE2NUoHt5Sdpump",
+      "agent": "scanner",
+      "title": "Migration 6mcDTu\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:09:29Z",
+      "kind": "scan",
+      "mint": "72KHiDP8XRKguX7Un2HCrNocPRGUrMtf4L1eLgccpump",
+      "agent": "scanner",
+      "title": "Migration 72KHiD\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:08:46Z",
+      "kind": "scan",
+      "mint": "HaWx3EyRrdifFDaMTkAR5qAzV8wAGmkvMZDdKtEQpump",
+      "agent": "scanner",
+      "title": "Migration HaWx3E\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:08:16Z",
+      "kind": "rejected",
+      "mint": "6H3T2Dnb68ftjA1BayY6Fc9rvYjUPpoeeK618Qt4pump",
+      "agent": "scanner",
+      "title": "Runner",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:05:52Z",
+      "kind": "scan",
+      "mint": "6H3T2Dnb68ftjA1BayY6Fc9rvYjUPpoeeK618Qt4pump",
+      "agent": "scanner",
+      "title": "Migration 6H3T2D\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:05:15Z",
+      "kind": "rejected",
+      "mint": "DBJY5C4fQwyVxrxj8GjECbTQ3LypTJMxuGkzrBVrpump",
+      "agent": "scanner",
+      "title": "dang",
+      "subtitle": "Scanner \u00b7 liq $0.1K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:05:15Z",
+      "kind": "rejected",
+      "mint": "EQiCZsRaAo6uziYSsxBmYpPUqHvBwrh7skm5qHTapump",
+      "agent": "scanner",
+      "title": "\u3082\u304b",
+      "subtitle": "Scanner \u00b7 liq $7.7K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:05:15Z",
+      "kind": "rejected",
+      "mint": "A1ho3aGj9xn8EJiMxzmAWfsE54dU27jVndjHNcQqpump",
+      "agent": "scanner",
+      "title": "MyCity",
+      "subtitle": "Scanner \u00b7 liq $14.6K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:04:00Z",
+      "kind": "scan",
+      "mint": "DBJY5C4fQwyVxrxj8GjECbTQ3LypTJMxuGkzrBVrpump",
+      "agent": "scanner",
+      "title": "Migration DBJY5C\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:02:35Z",
+      "kind": "scan",
+      "mint": "EQiCZsRaAo6uziYSsxBmYpPUqHvBwrh7skm5qHTapump",
+      "agent": "scanner",
+      "title": "Migration EQiCZs\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T17:02:11Z",
+      "kind": "scan",
+      "mint": "A1ho3aGj9xn8EJiMxzmAWfsE54dU27jVndjHNcQqpump",
+      "agent": "scanner",
+      "title": "Migration A1ho3a\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:56:14Z",
+      "kind": "rejected",
+      "mint": "5PbGgDZcv9ym5haEc84XL94t2UwqsXtaqzfJXFtvpump",
+      "agent": "scanner",
+      "title": "XArcade",
+      "subtitle": "Scanner \u00b7 liq $6.9K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:54:14Z",
+      "kind": "scan",
+      "mint": "5PbGgDZcv9ym5haEc84XL94t2UwqsXtaqzfJXFtvpump",
+      "agent": "scanner",
+      "title": "Migration 5PbGgD\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:50:51Z",
+      "kind": "rejected",
+      "mint": "DG14PVcEk7cDsEkRkeMiFMy2tnzK7jeo2MFB632uTezB",
+      "agent": "scanner",
+      "title": "Filtered DG14PVcE",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:50:13Z",
+      "kind": "rejected",
+      "mint": "BE7zw46ATHb3P5929GKTHzPgwWbyLyEzn8MyD336pump",
+      "agent": "scanner",
+      "title": "rich rich rich sahur",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:49:37Z",
+      "kind": "scan",
+      "mint": "BE7zw46ATHb3P5929GKTHzPgwWbyLyEzn8MyD336pump",
+      "agent": "scanner",
+      "title": "Migration BE7zw4\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:44:13Z",
+      "kind": "rejected",
+      "mint": "S8na83WAyKxuNYegkD6X9vTk8aNbTsxibNQttPzpump",
+      "agent": "scanner",
+      "title": "kill tremp",
+      "subtitle": "Scanner \u00b7 liq $8.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:44:12Z",
+      "kind": "rejected",
+      "mint": "AhBB6oRcmz5tdD7kdUoCGgD4TaU5xKh3rnLg4Q6ipump",
+      "agent": "scanner",
+      "title": "E-Moto",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:44:12Z",
+      "kind": "rejected",
+      "mint": "7hKbNsQ6qMvmN5DbhnL3WTrpDkgKtUS5g78gLbq6pump",
+      "agent": "scanner",
+      "title": "Grok Studio",
+      "subtitle": "Scanner \u00b7 liq $7.8K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:43:25Z",
+      "kind": "scan",
+      "mint": "S8na83WAyKxuNYegkD6X9vTk8aNbTsxibNQttPzpump",
+      "agent": "scanner",
+      "title": "Migration S8na83\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:42:04Z",
+      "kind": "scan",
+      "mint": "AhBB6oRcmz5tdD7kdUoCGgD4TaU5xKh3rnLg4Q6ipump",
+      "agent": "scanner",
+      "title": "Migration AhBB6o\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:41:45Z",
+      "kind": "scan",
+      "mint": "7hKbNsQ6qMvmN5DbhnL3WTrpDkgKtUS5g78gLbq6pump",
+      "agent": "scanner",
+      "title": "Migration 7hKbNs\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:41:11Z",
+      "kind": "rejected",
+      "mint": "BptUhhvqBEz644n15SQtLbbmEQB9WeVWpXd8fpfXpump",
+      "agent": "scanner",
+      "title": "GROK 5",
+      "subtitle": "Scanner \u00b7 liq $9.8K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:39:58Z",
+      "kind": "rejected",
+      "mint": "7X967HjCSUipkVXEKK1NAyiSaQyNSVDiheg3SL8B6RsT",
+      "agent": "scanner",
+      "title": "Filtered 7X967HjC",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:38:34Z",
+      "kind": "scan",
+      "mint": "BptUhhvqBEz644n15SQtLbbmEQB9WeVWpXd8fpfXpump",
+      "agent": "scanner",
+      "title": "Migration BptUhh\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:38:11Z",
+      "kind": "rejected",
+      "mint": "8GC3rRApuEt9HNRXRCJfkQdifQLUhabPQpeoyyXUpump",
+      "agent": "scanner",
+      "title": "Tintin",
+      "subtitle": "Scanner \u00b7 liq $8.2K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:35:33Z",
+      "kind": "scan",
+      "mint": "8GC3rRApuEt9HNRXRCJfkQdifQLUhabPQpeoyyXUpump",
+      "agent": "scanner",
+      "title": "Migration 8GC3rR\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:32:10Z",
+      "kind": "rejected",
+      "mint": "JAGPVbbtBqUgwi5whCX8Ag6ZRg2hrqN38q5ichncpump",
+      "agent": "scanner",
+      "title": "Magic Orb",
+      "subtitle": "Scanner \u00b7 liq $12.6K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:32:10Z",
+      "kind": "rejected",
+      "mint": "6mZ88koRf9EmQza9zhuUfW13rgm9ptqCbt2m5v9kpump",
+      "agent": "scanner",
+      "title": "Tori  Pet",
+      "subtitle": "Scanner \u00b7 liq $0.0K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:32:10Z",
+      "kind": "rejected",
+      "mint": "GPk9BzNVgYyb4FQ4YpodKnD9jZPoZ8hKveGV5pTqpump",
+      "agent": "scanner",
+      "title": "Grok Blox",
+      "subtitle": "Scanner \u00b7 liq $8.4K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:31:34Z",
+      "kind": "scan",
+      "mint": "JAGPVbbtBqUgwi5whCX8Ag6ZRg2hrqN38q5ichncpump",
+      "agent": "scanner",
+      "title": "Migration JAGPVb\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:31:23Z",
+      "kind": "rejected",
+      "mint": "3kBrg4yEHcyq82Y3EAZUM4KUJ5KP2E2SGfUYNbWJv9dM",
+      "agent": "scanner",
+      "title": "Filtered 3kBrg4yE",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:29:49Z",
+      "kind": "scan",
+      "mint": "6mZ88koRf9EmQza9zhuUfW13rgm9ptqCbt2m5v9kpump",
+      "agent": "scanner",
+      "title": "Migration 6mZ88k\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:29:24Z",
+      "kind": "scan",
+      "mint": "GPk9BzNVgYyb4FQ4YpodKnD9jZPoZ8hKveGV5pTqpump",
+      "agent": "scanner",
+      "title": "Migration GPk9Bz\u2026",
+      "subtitle": "waiting room",
+      "value": "",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:23:09Z",
+      "kind": "rejected",
+      "mint": "Cys9BohEJr2nQ5hqgypAs5QP2F6cLbH8wqERUpTtpump",
+      "agent": "scanner",
+      "title": "MoonCoin",
+      "subtitle": "Scanner \u00b7 liq $8.1K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:23:09Z",
+      "kind": "rejected",
+      "mint": "4n8nyKHyRgnPCLeMkbd1pAcgqJeSp392ZytckzEupump",
+      "agent": "scanner",
+      "title": "BitHub",
+      "subtitle": "Scanner \u00b7 liq $10.4K",
+      "value": "Skipped",
+      "source": null
+    },
+    {
+      "ts": "2027-01-02T16:21:51Z",
+      "kind": "rejected",
+      "mint": "F6cRxM9NuefQRw6nmArcFWvP7hkGmojJSMb7q3HFv7bU",
+      "agent": "scanner",
+      "title": "Filtered F6cRxM9N",
+      "subtitle": "Scanner \u00b7 filtered: not pump",
+      "value": "Skipped",
+      "source": null
+    }
+  ],
+  "account": {
+    "mode": "PAPER",
+    "stack": 600.0,
+    "stop_pct": 6.0,
+    "trail_pct": 12.0,
+    "analyst_mode": "rules",
+    "fomo_handle": "bryantrades05120",
+    "profile_url": "https://fomo.family/profile/bryantrades05120?source=share_link&r=savipww",
+    "signup_url": "https://fomo.family/r/savipww",
+    "notifier": "telegram",
+    "webpush": false,
+    "plan": "B"
+  },
+  "chart": {
+    "LIVE": [
+      {
+        "t": "2026-11-06T09:01:08Z",
+        "v": 600.0
+      }
+    ],
+    "1H": [
+      {
+        "t": "2026-11-06T09:01:08Z",
+        "v": 600.0
+      }
+    ],
+    "4H": [
+      {
+        "t": "2026-11-06T09:01:08Z",
+        "v": 600.0
+      }
+    ],
+    "1D": [
+      {
+        "t": "2026-11-06T09:01:08Z",
+        "v": 600.0
+      }
+    ],
+    "1W": [
+      {
+        "t": "2026-11-06T09:01:08Z",
+        "v": 600.0
+      }
+    ],
+    "ALL": [
+      {
+        "t": "2026-11-06T09:01:08Z",
+        "v": 600.0
+      }
+    ]
+  },
+  "chart_points": [
+    {
+      "t": "2026-11-06T09:01:08Z",
+      "v": 600.0
+    }
+  ],
+  "chart_marks": [],
+  "publish_every_s": 480,
+  "copy": {
+    "signals": [
+      {
+        "ts": "2027-01-02T15:08:34Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "73kHgX4SwpoWCPXwcs51nQma9otu6oNWziWYTndXpump",
+        "signature": "528SrYnjefwWC4zndzoc8unpuBMmLYpRuVrsKEwmkg3P6XuGrqWgSRLWJdEP1di8SD5kEa8DTBMsPY4cPbyFW7FY",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T15:07:56Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "73kHgX4SwpoWCPXwcs51nQma9otu6oNWziWYTndXpump",
+        "signature": "528SrYnjefwWC4zndzoc8unpuBMmLYpRuVrsKEwmkg3P6XuGrqWgSRLWJdEP1di8SD5kEa8DTBMsPY4cPbyFW7FY",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T15:02:57Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+        "signature": "PrgwnVMrR8G484ADreyZAbyxQjGmoxhTEhnQViCeBiJR5zB14G6kmYwHLmX4ZKGmaiQWPYmgXARfxmb9UoZ4KjB",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T15:03:11Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+        "signature": "5dQ5DrEXPtcqs4sSosnjBa5crDBv8AWJ79FEHzhfoC6j9wDKZ5hapDHVQ9TYeaKyWzwGB2P4ozSRtcS9cRauUq47",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T15:03:21Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+        "signature": "4VM2voCCgZDu7KJrYq8x9R2eVSFkMgNoeMH1uz28a1WwRU6Hi6xrygv5aNwM9w6kcqoVkdkHiYBq6PXw91xKyr9L",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T15:03:28Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC",
+        "signature": "2E1HxeYHemtnjv4wafqrJPZS67yemkES8Jiw2rVfEggKKfu46W38sZPREghrnr8dGsRvrPN4km9BKg39gZ1HbATN",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T14:45:19Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+        "signature": "4rVttDS4eCoUQkJkPA3Utns2eb4BuTnEqDSiBKUNAFDMySCmE2hwTenLSDRFFAZYHtZdtjtqT2gB4S9PdmPKDgyU",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T14:45:50Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+        "signature": "4S1iSgb1csePnvjr46v9fCmMwyBy3UxJVkDBM5bKkjepWuuEAie6bB9xLcLrtaEhVbBGgBsoEsH4JpYJtEzxp5QV",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T14:46:23Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+        "signature": "5PQZvNpudMAPD4iLt87wwCRF8dtcubTvEJ8kncFVwLKtPS8hwLkxhrviBahH72GF2FWX8FUmKQEXQewuYVK1LK8y",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T14:46:39Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+        "signature": "3qvhLT1ZhpMPACGKkCu6ELKWj1ueVc3T8zgBkCYeesa51ynU7NeFZ3x5QQtughvnDEn14zNrRwaXMYdjkPAfcdsn",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T14:46:49Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+        "signature": "3Vqkgkq2qnHq82xr5XLsnbX1D9NwHdgBPCwvn5uRcCY3Kht9gbxeU5s8TKG8jNwMntr7m2TCTWjr3F6JpMaHQ1QK",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T14:46:49Z",
+        "handle": "himreaper",
+        "wallet": "3kaZ25mojdsPZaxyFmFks9cr1WW44SujAJjLKFWGzYrP",
+        "mint": "FBZSpc9wtRWS1G9AuKGqXnQYUTwb61n78gBKchHRpump",
+        "signature": "3Vqkgkq2qnHq82xr5XLsnbX1D9NwHdgBPCwvn5uRcCY3Kht9gbxeU5s8TKG8jNwMntr7m2TCTWjr3F6JpMaHQ1QK",
+        "symbol": null,
+        "source": "copy:himreaper",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T12:30:21Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "BT845WxZtv9qmmEiGXB9rueBi1LT1ViHr6gbYx142FFP",
+        "signature": "4V3AmktUAc4A5aZ73QpQcGoxuL5jHD9NxLBg1Y5rL7CKtfmCU18AJaVwd8fTDzeFaWiXVoyScsgMKKMNMKcJU1G1",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T11:12:52Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "BT845WxZtv9qmmEiGXB9rueBi1LT1ViHr6gbYx142FFP",
+        "signature": "46wCfY2D81xTSZvYcQ4jdW564FpaPN1mj7MXkt4ocp8G1SQzZ7nVwmmfKnhKFMKDbf3JSCGZRqbQrBPDCK4a1fHf",
+        "symbol": "Topcat",
+        "source": "copy:starcatcher444",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "liq $15.1K"
+      },
+      {
+        "ts": "2027-01-02T11:05:32Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "BT845WxZtv9qmmEiGXB9rueBi1LT1ViHr6gbYx142FFP",
+        "signature": "46wCfY2D81xTSZvYcQ4jdW564FpaPN1mj7MXkt4ocp8G1SQzZ7nVwmmfKnhKFMKDbf3JSCGZRqbQrBPDCK4a1fHf",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T11:08:06Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+        "signature": "4ooZPAoP73TjVbZ5Vs1MpsaccsK6y8PaD3Bcysb41SedM4pFoMwz6iXfG8E23oAerZdN12fFtfS5wKXYNmbhDXp5",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T11:08:23Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+        "signature": "2bH6vMjECfNZVyYZWToVxc4j1Pgqf51F7AsKVWRB5zjcRRb5MK1wcQiJaG3KMuKzXpqsvf6rJW5XpJWHZ4ETH4jP",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T11:08:33Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+        "signature": "2Y9YHYRNyXA3XjPJ1GuswhNMvcGSLeSVgtrR6uazncnz4qWiCUE9iapB1QRMzEDzEok7pRC7qzp7DxPaep9JZTEX",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T11:08:57Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "BT845WxZtv9qmmEiGXB9rueBi1LT1ViHr6gbYx142FFP",
+        "signature": "LaQfXVb9eh1vsZUQRabc9VvRRah7au1MgBhwLyBUXtwYcgMaxUpm6rK3jK4pELZxT4MKwCAymtSNSZUZG8bAbRn",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T09:52:08Z",
+        "handle": "diarra_mmd",
+        "wallet": "5mqi9RDFzbrevHvzWPR8D66gKR582oqZRxdiNHsgrY41",
+        "mint": "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump",
+        "signature": "5oie1WEFWRLpvuNy7qXeHnwAU7M1egzrvnqY5YryvW8wKHTvpf4GANzj7HvoQjtSfH3itYDtuEZ3GE34PQLEyCZD",
+        "symbol": null,
+        "source": "copy:diarra_mmd",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T09:51:46Z",
+        "handle": "diarra_mmd",
+        "wallet": "5mqi9RDFzbrevHvzWPR8D66gKR582oqZRxdiNHsgrY41",
+        "mint": "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump",
+        "signature": "5oie1WEFWRLpvuNy7qXeHnwAU7M1egzrvnqY5YryvW8wKHTvpf4GANzj7HvoQjtSfH3itYDtuEZ3GE34PQLEyCZD",
+        "symbol": null,
+        "source": "copy:diarra_mmd",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T09:52:08Z",
+        "handle": "diarra_mmd",
+        "wallet": "5mqi9RDFzbrevHvzWPR8D66gKR582oqZRxdiNHsgrY41",
+        "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+        "signature": "2K7FAfGUbTo2kfFuBQwBdpAzjqh3YvTzBj4qAicHasZ4rF5ynJMV7ttqhp8GMudS4L3UdMqVHfFdnxzDMeNGTfBA",
+        "symbol": null,
+        "source": "copy:diarra_mmd",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T09:52:05Z",
+        "handle": "diarra_mmd",
+        "wallet": "5mqi9RDFzbrevHvzWPR8D66gKR582oqZRxdiNHsgrY41",
+        "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+        "signature": "2K7FAfGUbTo2kfFuBQwBdpAzjqh3YvTzBj4qAicHasZ4rF5ynJMV7ttqhp8GMudS4L3UdMqVHfFdnxzDMeNGTfBA",
+        "symbol": null,
+        "source": "copy:diarra_mmd",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T08:20:42Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "64mvpaaoe7RVsFw6MQ5r86ShJucoVdiWZB9xeMjeX5CKHk8Bx2U3AcSqNEaMH2uCvkhirrr4qQSHgXWEgk9SFzPF",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T08:17:41Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "64mvpaaoe7RVsFw6MQ5r86ShJucoVdiWZB9xeMjeX5CKHk8Bx2U3AcSqNEaMH2uCvkhirrr4qQSHgXWEgk9SFzPF",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T08:15:42Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "67DXLm7zc8TMowv6HR8ynQTA45NVPCudDJmvFNJQNogWfS4pkRYgy2S5SNi97h6XYDfSS2cTT724JsCskHqN4hYW",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T08:14:25Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "67DXLm7zc8TMowv6HR8ynQTA45NVPCudDJmvFNJQNogWfS4pkRYgy2S5SNi97h6XYDfSS2cTT724JsCskHqN4hYW",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T05:54:59Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU",
+        "signature": "3FxL5b6wcM23yMqWnA7gTa1YquC1gDHLLcz6oVnFE8Tq1mCFSaN4hMGr2W7zJMAxbuUgW6u2sngVS2AB4oMUaxTD",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T05:52:25Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU",
+        "signature": "3FxL5b6wcM23yMqWnA7gTa1YquC1gDHLLcz6oVnFE8Tq1mCFSaN4hMGr2W7zJMAxbuUgW6u2sngVS2AB4oMUaxTD",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T03:36:41Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "4FDqzE6yPVabnLgyv5bNG8BdsfzCaQ8nATYgjRe6ABE7sciTggSdcWsSqkKWVHSnxHg2G2yars81riZTujxXFdEQ",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T03:00:42Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "4iK22rHKH67ruYDegBdPPz7bS4aGo4GN5wZZdGov2onU67rSkJCHeGGqSYV3Vp8onBw9x4wsqiTg3vvKX7TgUAQa",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T02:57:30Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "4iK22rHKH67ruYDegBdPPz7bS4aGo4GN5wZZdGov2onU67rSkJCHeGGqSYV3Vp8onBw9x4wsqiTg3vvKX7TgUAQa",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T02:45:42Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "4r3gdroQ1V6L6ycgAPZgU37bUdwKER9NtJHNMZz8LKY5Bp9XfuJAw3TFsKGhXJQmigqk33xBi8UDDjvbzSZA62bQ",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T02:43:35Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "4r3gdroQ1V6L6ycgAPZgU37bUdwKER9NtJHNMZz8LKY5Bp9XfuJAw3TFsKGhXJQmigqk33xBi8UDDjvbzSZA62bQ",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T02:45:42Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "C25uhdJh2wMJeJFLWCv8UAzbWnoqxUmhsY1HafkMXJHTTz8vg3ff82uTe41AogAakbChBDXnU3BgS1LpNLzz7h9",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T02:44:59Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "C25uhdJh2wMJeJFLWCv8UAzbWnoqxUmhsY1HafkMXJHTTz8vg3ff82uTe41AogAakbChBDXnU3BgS1LpNLzz7h9",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T01:13:13Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "4fsB2DYr9aGFwB5BuNLnEj1nTqnFy7FqdX531PZ2gYuiAitkCoHicL1obZTeZBqfxQ2SBWii8Q4sZqpjowMwweXv",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T00:49:59Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "2n7axM2Qp5zZi8PMi6BytfbMfHueLTrkKbpi4Ejbf9FewtdeiaJuu3bCmUUN983pYg9Nht83Fx5HwvBWUgqxV3b2",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T00:47:34Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "2n7axM2Qp5zZi8PMi6BytfbMfHueLTrkKbpi4Ejbf9FewtdeiaJuu3bCmUUN983pYg9Nht83Fx5HwvBWUgqxV3b2",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T00:44:59Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "5pgNVWhazEvscoLfbyK3oArV6UHNc2Htyzb1Q4RdbvEyj652r8aMf34gLpyWS56XeMVcH9rq5gWsaY8R2r51hS5a",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T00:43:07Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "5pgNVWhazEvscoLfbyK3oArV6UHNc2Htyzb1Q4RdbvEyj652r8aMf34gLpyWS56XeMVcH9rq5gWsaY8R2r51hS5a",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T00:39:59Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "5pEXXRUXmGCjZeLUgsqzXiDT4ALyZEgEYUt8Mi7FC3GQ7HkWcgr5zVdZXSpEMs28DwXZxZRtzpoM5CzVpNBKsfbE",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T00:36:32Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "5pEXXRUXmGCjZeLUgsqzXiDT4ALyZEgEYUt8Mi7FC3GQ7HkWcgr5zVdZXSpEMs28DwXZxZRtzpoM5CzVpNBKsfbE",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-02T00:34:59Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "3SPYsJeaZpUojk9NTrYjDKhzDmViYhnMNf36TJjGreywMzvQVg2WTGt1gGNt2JB47avSkroXqzJRHbVJdLWiwYHn",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-02T00:31:17Z",
+        "handle": "starcatcher444",
+        "wallet": "6xmMW5JPSEfeRuNdkxixHWsm4Sf57SdXybA3BdwZzrM1",
+        "mint": "CDmpN8iSYcq61VKB3M1mCmgc4EvYzQwwNiQcCjgXpump",
+        "signature": "3SPYsJeaZpUojk9NTrYjDKhzDmViYhnMNf36TJjGreywMzvQVg2WTGt1gGNt2JB47avSkroXqzJRHbVJdLWiwYHn",
+        "symbol": null,
+        "source": "copy:starcatcher444",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-01T21:40:41Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "2PngNLfXsqZKG3Hdpy2kNtiiXjiHSnfXxCyaYVZLsesKC88iE78qnmar2UTUATPkAWjNXX2u7GYapnwHRj5MK8JV",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-01T21:39:13Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "2PngNLfXsqZKG3Hdpy2kNtiiXjiHSnfXxCyaYVZLsesKC88iE78qnmar2UTUATPkAWjNXX2u7GYapnwHRj5MK8JV",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-01T21:35:42Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "4JcfpdstqEUTiMpcfZ7EQKoXiEjnL8otzMqCCdaXNRkcoT5nsmjubwxwa5VrmEVk3Nmirxo4zPAMnm1K2B4LaE9n",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "scanner",
+        "verdict": "kill",
+        "reason": "already decided"
+      },
+      {
+        "ts": "2027-01-01T21:32:20Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "4JcfpdstqEUTiMpcfZ7EQKoXiEjnL8otzMqCCdaXNRkcoT5nsmjubwxwa5VrmEVk3Nmirxo4zPAMnm1K2B4LaE9n",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "detected",
+        "verdict": "seen",
+        "reason": null
+      },
+      {
+        "ts": "2027-01-01T20:32:14Z",
+        "handle": "minhxdynasty",
+        "wallet": "3WxibuvNHxSfMY5mBXfzqmbA3svtKpWBUtCqan33PxJS",
+        "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+        "signature": "2Toxmi5WkCRDpGvxmZY7MmRwAq7kSW3hPcKJaDHKrB5AscFzKe2mUQULbQ7bJuT6ef6nS53APiidaUDG22A4G5j9",
+        "symbol": null,
+        "source": "copy:minhxdynasty",
+        "stage": "detected",
+        "verdict": "sell",
+        "reason": null
+      }
+    ],
+    "detected": 34,
+    "paper_trades": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "EQiCZsRaAo6uziYSsxBmYpPUqHvBwrh7skm5qHTapump",
+  "name": "\u3082\u304b",
+  "symbol": "Moca",
+  "price": 1.839e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T17:05:15Z",
+      "v": 1.839e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=EQiCZsRaAo6uziYSsxBmYpPUqHvBwrh7skm5qHTapump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

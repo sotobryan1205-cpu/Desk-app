@@ -1,0 +1,18 @@
+{
+  "mint": "FkfXGmApTVQVhzAKUjb3r2Q7oUdVUuyJJKjwNR8gpump",
+  "name": "ERROR",
+  "symbol": "404",
+  "price": 2.195e-07,
+  "candles": [
+    {
+      "t": "2027-01-02T17:20:17Z",
+      "v": 2.195e-07
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=FkfXGmApTVQVhzAKUjb3r2Q7oUdVUuyJJKjwNR8gpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

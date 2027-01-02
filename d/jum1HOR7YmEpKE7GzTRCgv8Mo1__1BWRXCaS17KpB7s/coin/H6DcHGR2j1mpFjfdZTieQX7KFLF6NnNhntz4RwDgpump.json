@@ -1,0 +1,18 @@
+{
+  "mint": "H6DcHGR2j1mpFjfdZTieQX7KFLF6NnNhntz4RwDgpump",
+  "name": "Soljack",
+  "symbol": "$SLJK",
+  "price": 1.674e-08,
+  "candles": [
+    {
+      "t": "2027-01-02T17:23:18Z",
+      "v": 1.674e-08
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=H6DcHGR2j1mpFjfdZTieQX7KFLF6NnNhntz4RwDgpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

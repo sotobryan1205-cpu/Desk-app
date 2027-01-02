@@ -1,0 +1,18 @@
+{
+  "mint": "JAGPVbbtBqUgwi5whCX8Ag6ZRg2hrqN38q5ichncpump",
+  "name": "Magic Orb",
+  "symbol": "ORB",
+  "price": 4.533e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T16:32:10Z",
+      "v": 4.533e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=JAGPVbbtBqUgwi5whCX8Ag6ZRg2hrqN38q5ichncpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

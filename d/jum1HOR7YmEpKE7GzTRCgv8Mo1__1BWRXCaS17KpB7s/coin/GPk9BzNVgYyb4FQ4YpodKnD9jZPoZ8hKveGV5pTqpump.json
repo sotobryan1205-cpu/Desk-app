@@ -1,0 +1,18 @@
+{
+  "mint": "GPk9BzNVgYyb4FQ4YpodKnD9jZPoZ8hKveGV5pTqpump",
+  "name": "Grok Blox",
+  "symbol": "GROKBLOX",
+  "price": 2.136e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T16:32:09Z",
+      "v": 2.136e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=GPk9BzNVgYyb4FQ4YpodKnD9jZPoZ8hKveGV5pTqpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

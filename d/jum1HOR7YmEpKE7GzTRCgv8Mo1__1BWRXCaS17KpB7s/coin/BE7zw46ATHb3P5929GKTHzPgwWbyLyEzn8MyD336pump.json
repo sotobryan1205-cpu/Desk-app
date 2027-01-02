@@ -1,0 +1,18 @@
+{
+  "mint": "BE7zw46ATHb3P5929GKTHzPgwWbyLyEzn8MyD336pump",
+  "name": "rich rich rich sahur",
+  "symbol": "RRR",
+  "price": 3.03e-08,
+  "candles": [
+    {
+      "t": "2027-01-02T16:50:13Z",
+      "v": 3.03e-08
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=BE7zw46ATHb3P5929GKTHzPgwWbyLyEzn8MyD336pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

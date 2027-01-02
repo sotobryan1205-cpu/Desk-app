@@ -1,0 +1,18 @@
+{
+  "mint": "A1ho3aGj9xn8EJiMxzmAWfsE54dU27jVndjHNcQqpump",
+  "name": "MyCity",
+  "symbol": "MyCity",
+  "price": 5.58e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T17:05:14Z",
+      "v": 5.58e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=A1ho3aGj9xn8EJiMxzmAWfsE54dU27jVndjHNcQqpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

@@ -1,0 +1,18 @@
+{
+  "mint": "8GC3rRApuEt9HNRXRCJfkQdifQLUhabPQpeoyyXUpump",
+  "name": "Tintin",
+  "symbol": "Tintin",
+  "price": 2.048e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T16:38:10Z",
+      "v": 2.048e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=8GC3rRApuEt9HNRXRCJfkQdifQLUhabPQpeoyyXUpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

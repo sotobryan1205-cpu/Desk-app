@@ -1,0 +1,18 @@
+{
+  "mint": "35PCne5xUsAZ9apW7hFtCyTBYTZKzdYjg399i75Mpump",
+  "name": "SpeakBuild",
+  "symbol": "SPEAKBUILD",
+  "price": 2.994e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T17:23:18Z",
+      "v": 2.994e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=35PCne5xUsAZ9apW7hFtCyTBYTZKzdYjg399i75Mpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

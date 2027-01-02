@@ -1,0 +1,18 @@
+{
+  "mint": "4n8nyKHyRgnPCLeMkbd1pAcgqJeSp392ZytckzEupump",
+  "name": "BitHub",
+  "symbol": "BitHub",
+  "price": 3.134e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T16:23:08Z",
+      "v": 3.134e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=4n8nyKHyRgnPCLeMkbd1pAcgqJeSp392ZytckzEupump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

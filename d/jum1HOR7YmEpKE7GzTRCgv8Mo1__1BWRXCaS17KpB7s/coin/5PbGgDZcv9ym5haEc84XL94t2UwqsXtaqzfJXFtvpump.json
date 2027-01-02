@@ -1,0 +1,18 @@
+{
+  "mint": "5PbGgDZcv9ym5haEc84XL94t2UwqsXtaqzfJXFtvpump",
+  "name": "XArcade",
+  "symbol": "XArcade",
+  "price": 1.542e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T16:56:13Z",
+      "v": 1.542e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=5PbGgDZcv9ym5haEc84XL94t2UwqsXtaqzfJXFtvpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

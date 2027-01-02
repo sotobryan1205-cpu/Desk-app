@@ -1,0 +1,18 @@
+{
+  "mint": "BptUhhvqBEz644n15SQtLbbmEQB9WeVWpXd8fpfXpump",
+  "name": "GROK 5",
+  "symbol": "GROK5",
+  "price": 2.74e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T16:41:11Z",
+      "v": 2.74e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=BptUhhvqBEz644n15SQtLbbmEQB9WeVWpXd8fpfXpump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}

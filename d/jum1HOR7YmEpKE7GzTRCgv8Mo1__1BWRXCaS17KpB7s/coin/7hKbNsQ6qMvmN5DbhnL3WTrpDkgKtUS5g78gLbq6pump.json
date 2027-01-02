@@ -1,0 +1,18 @@
+{
+  "mint": "7hKbNsQ6qMvmN5DbhnL3WTrpDkgKtUS5g78gLbq6pump",
+  "name": "Grok Studio",
+  "symbol": "STUDIO",
+  "price": 1.905e-05,
+  "candles": [
+    {
+      "t": "2027-01-02T16:44:11Z",
+      "v": 1.905e-05
+    }
+  ],
+  "market_cap": null,
+  "liquidity": null,
+  "holders": null,
+  "age": null,
+  "coin_url": "https://fomo.family/coin?address=7hKbNsQ6qMvmN5DbhnL3WTrpDkgKtUS5g78gLbq6pump&chainId=1399811149&r=savipww&source=share_link",
+  "position": null
+}
